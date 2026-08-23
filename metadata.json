@@ -1,0 +1,6 @@
+{
+  "name": "CoolGlows - AC & Lighting Solutions",
+  "description": "Professional AC Services, AMC, Installation, Repair, Signage & Lighting Solutions in Kolkata.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
